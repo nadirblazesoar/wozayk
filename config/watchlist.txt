@@ -1,0 +1,11 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Watchlist — now OPTIONAL and empty by default.
+#
+# The candidate universe is discovered DYNAMICALLY every run from the live
+# market — the full-market relative-volume scan + Yahoo Finance screens +
+# near-real-time pre-market movers — via lib.screener.dynamic_universe(),
+# unioned with your current IBKR holdings. There is no hardcoded core list.
+#
+# You may still PIN a few tickers here (one per line, no #) to force them into
+# every run's universe on top of what discovery finds — e.g. a name you want
+# tracked even on a quiet day. Leave empty to rely purely on live discovery.
